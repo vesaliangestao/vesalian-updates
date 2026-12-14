@@ -1,9 +1,9 @@
 {
-  "version": "0.2.47",
+  "version": "0.2.48",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdk04NW15R3h3YWlYek1aaG0wT1RtVHN0aHc0L3RyMzFrWFd3RTBHTHR6VVN1cktiYm1iV0xXRFZsUDBpTnB3cEwrWTg0T3RxUTNMWkRtcTdJdlFab2JwdllsTUdJWndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM3Nzc0CWZpbGU6VmVzYWxpYW5fMC4yLjQ3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNDcKajRWNUwrR3BtRGFTMnhPcHRoU3JseURtZDhJYlJidSs5TGY4ZVhMaEVIamM2OWFYWDFLRGQxMGVqWFBHeFN6R1VtRldFZjF5dS9pR1R5ZVNmczRVQXc9PQo=",
-      "url": "https://vesaliangestao.github.io/vesalian-updates/Vesalian_0.2.47_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdk04NW15R3h3YXA1T1BkdXloVDRJMGh2aWVtUFFBa2xOcDBjemFpU0VBeHAwOUNrbG1nb1dydCtBZ3duRk9YY3BUMlBmUEkyL3MxZld2S1crdE5OaDA4MVJoQWhUK3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjkwMzU5CWZpbGU6VmVzYWxpYW5fMC4yLjQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNDgKMVNiNi9UZC8xNHJ3V1NuZG4vNk1mdnZKR0lTZVBtdTdCdDlDQ3lMUFNhYk9Kbk9ST290Wm1mQ1REbVB0R2RzYXJud0lEeld5bEpSNXkxa3FtUkRqQ3c9PQo=",
+      "url": "https://vesaliangestao.github.io/vesalian-updates/Vesalian_0.2.48_x64-setup.exe"
     }
   }
 }
